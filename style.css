@@ -1,0 +1,295 @@
+
+/* PENGATURAN AWAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0b1f38;
+    color: white;
+}
+
+
+/* MENU BAGIAN ATAS */
+header {
+    width: 100%;
+    background-color: #0b1f38;
+    padding: 15px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+
+/* LOGO TOKO */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    width: 45px;
+    height: 45px;
+
+    background-image:
+     url("C:\\Users\\Hype AMD\\Downloads\\Erbe Garage Chibi Racing Mascot.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.logo h2 {
+    color: #38bdf8;
+}
+
+
+/* MENU NAVIGASI */
+nav a {
+    color: white;
+    text-decoration: none;
+
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+
+/* BERANDA */
+.beranda {
+    min-height: 600px;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+    url("c:\\Users\\Hype AMD\\Documents\\WhatsApp Image 2026-12-03 at 18.17.09.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;   
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.isi-beranda h1 {
+    font-size: 40px;
+    color: rgb(58, 129, 159);
+}
+
+.isi-beranda h2 {
+    margin: 15px 0;
+}
+
+.isi-beranda p {
+    margin-bottom: 30px;
+}
+
+
+/* TOMBOL */
+.tombol {
+    display: inline-block;
+
+    background-color: #38bdf8;
+    color: white;
+
+    padding: 13px 25px;
+
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.tombol:hover {
+    background-color: #38bdf8;
+}
+
+
+/* HALAMAN BARANG */
+.barang {
+    padding: 60px 30px;
+    text-align: center;
+}
+
+.barang h1,
+.tentang h1,
+.kontak h1 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.subjudul {
+    margin-bottom: 35px;
+}
+
+
+/* DAFTAR BARANG */
+.daftar-barang {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+
+/* KARTU PRODUK */
+.card {
+    width: 230px;
+
+    background-color: #102b49;
+
+    padding: 15px;
+
+    border-radius: 12px;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+
+/* FOTO PRODUK */
+.foto-produk {
+    width: 100%;
+    height: 160px;
+
+    background-color: #193c5e;
+
+    object-fit: contain;
+    border-radius: 8px;
+
+    margin-bottom: 15px;
+}
+
+
+/* NAMA DAN HARGA */
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.harga {
+    color: #38bdf8;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+
+/* TOMBOL DETAIL */
+.card button {
+    width: 100%;
+    padding: 10px;
+
+    background-color: #38bdf8;
+    color: white;
+
+    border: none;
+    border-radius: 7px;
+
+    cursor: pointer;
+}
+
+.card button:hover {
+    background-color: #38bdf8;
+}
+
+
+/* HALAMAN TENTANG */
+.tentang {
+    background-color: #0b1f38;
+
+    padding: 70px 30px;
+    text-align: center;
+}
+
+.tentang p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+
+/* HALAMAN KONTAK */
+.kontak {
+    padding: 70px 30px;
+    text-align: center;
+}
+
+.kontak p {
+    margin-bottom: 25px;
+}
+
+
+/* FOOTER */
+footer {
+    background-color: #0b1f38;
+
+    padding: 30px;
+    text-align: center;
+}
+
+footer h2 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin: 8px;
+}
+
+
+/* TAMPILAN HP */
+@media screen and (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 13px;
+    }
+
+    .isi-beranda h1 {
+        font-size: 28px;
+    }
+
+    .daftar-barang {
+        gap: 15px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 300px;
+    }
+
+}
